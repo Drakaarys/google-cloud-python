@@ -8,6 +8,18 @@ Older versions of this project were distributed as [pybigquery][0].
 
 [1]: https://pypi.org/project/sqlalchemy-bigquery/#history
 
+## [1.19.1](https://github.com/googleapis/google-cloud-python/compare/sqlalchemy-bigquery-v1.19.0...sqlalchemy-bigquery-v1.19.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **sqlalchemy-bigquery:** increase minimum versions of dependencies ([#19563](https://github.com/googleapis/google-cloud-python/issues/19563)) ([3f0b719](https://github.com/googleapis/google-cloud-python/commit/3f0b7194ea2866777cf57ce7cfa076d0206e028d))
+
+
+### Documentation
+
+* point handwritten READMEs to setup.py/pyproject.toml for supported Python versions ([#19499](https://github.com/googleapis/google-cloud-python/issues/19499)) ([140d836](https://github.com/googleapis/google-cloud-python/commit/140d836e2bf0224a0ed5f73f5bf0b06220d364ab))
+
 ## [1.19.0](https://github.com/googleapis/google-cloud-python/compare/sqlalchemy-bigquery-v1.18.0...sqlalchemy-bigquery-v1.19.0) (2026-12-03)
 
 
