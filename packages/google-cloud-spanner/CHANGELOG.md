@@ -4,6 +4,28 @@
 
 [1]: https://pypi.org/project/google-cloud-spanner/#history
 
+## [3.73.0](https://github.com/googleapis/google-cloud-python/compare/google-cloud-spanner-v3.72.3...google-cloud-spanner-v3.73.0) (2026-12-15)
+
+
+### Features
+
+* **spanner:** add cached data-plane database dialect detection ([#19391](https://github.com/googleapis/google-cloud-python/issues/19391)) ([97d87a3](https://github.com/googleapis/google-cloud-python/commit/97d87a3b5672edfe5ea1ca287d9ac02191383042))
+
+
+### Bug Fixes
+
+* **spanner:** harden sync system test instance scrubbing and teardown ([#19259](https://github.com/googleapis/google-cloud-python/issues/19259)) ([01951b3](https://github.com/googleapis/google-cloud-python/commit/01951b37ccd47cbed0a7922ac8d4d5141a520b8c))
+* **spanner:** honor read_only in Cursor.executemany ([#19463](https://github.com/googleapis/google-cloud-python/issues/19463)) ([61cd6eb](https://github.com/googleapis/google-cloud-python/commit/61cd6eb8d6ccb969ba7410455c11423d3f216b03))
+* **spanner:** preserve previous transaction ID across retries ([#19443](https://github.com/googleapis/google-cloud-python/issues/19443)) ([619a510](https://github.com/googleapis/google-cloud-python/commit/619a5109262048b667fef6efa04bdbb1fa0e8270))
+* **spanner:** read structured RetryInfo and cap aborted transaction backoff ([#19442](https://github.com/googleapis/google-cloud-python/issues/19442)) ([425b0b7](https://github.com/googleapis/google-cloud-python/commit/425b0b7334a0cf37225525a9d1b1f2e8d15235c0))
+* **spanner:** retry DB-API transactions iteratively with backoff ([#19444](https://github.com/googleapis/google-cloud-python/issues/19444)) ([7d76dd5](https://github.com/googleapis/google-cloud-python/commit/7d76dd56538d6afaa2a06ef62b38ec47acab2d15))
+* **spanner:** unify unary retries in snapshot RPCs ([#19473](https://github.com/googleapis/google-cloud-python/issues/19473)) ([73c7c03](https://github.com/googleapis/google-cloud-python/commit/73c7c0335f7794ac105054410489f49434611fc8))
+
+
+### Performance Improvements
+
+* **spanner:** cache underlying Client and Database handles in DB-API ([#19517](https://github.com/googleapis/google-cloud-python/issues/19517)) ([4cbdb80](https://github.com/googleapis/google-cloud-python/commit/4cbdb809030d1363fc565ddcfbf913cf776f07e6))
+
 ## [3.72.3](https://github.com/googleapis/google-cloud-python/compare/google-cloud-spanner-v3.72.2...google-cloud-spanner-v3.72.3) (2026-12-10)
 
 
